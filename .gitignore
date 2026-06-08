@@ -1,0 +1,13 @@
+# training outputs and logs
+runs/
+logs/
+.cache_home/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# editor / os
+.DS_Store
